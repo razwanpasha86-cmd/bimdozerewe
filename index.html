@@ -21,6 +21,7 @@ html[dir=rtl] #yard{transform:scaleX(-1)}
 #yard::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(10,11,16,.9),rgba(10,11,16,.45) 38%,transparent 58%),linear-gradient(to top,var(--night),transparent 24%)}
 #top .wrap{position:relative;padding-block:90px 60px}#say{max-width:430px}
 #say h1{font-size:clamp(54px,7.4vw,104px);line-height:1.3;text-shadow:0 0 44px #7a120d}
+#logo{border-radius:14px;margin-bottom:10px;box-shadow:0 0 34px rgba(0,0,0,.7)}
 #say h1{width:max-content;max-width:min(620px,100vw - 40px)}
 #say .tag{font-size:22px;color:#d9685b;margin-bottom:30px}
 .dl{display:inline-block;background:var(--blood);color:#fff;text-decoration:none;font-weight:700;font-size:21px;line-height:1.5;padding:15px 34px;border-radius:3px;transition:background .2s}.dl:hover{background:#c23328}
@@ -53,7 +54,7 @@ footer{padding:44px 0 60px;font-size:16px;color:var(--dim)}footer p{max-width:76
 <header id="top">
  <div id="yard" aria-hidden="true"><img class="on" src="img/boy1.jpg" alt=""><img src="img/boy2.jpg" alt=""><img src="img/boy3.jpg" alt=""></div>
  <select id="lang" aria-label="Language"><option value="ckb">کوردی</option><option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ku">Kurmancî</option><option value="fa">فارسی</option></select>
- <div class="wrap"><div id="say"><h1 data-t="title">بمدۆزەرەوە</h1><p class="tag" data-t="tag">هەندێک یاری هەرگیز تەواو نابن.</p><a class="dl" href="https://github.com/razwanpasha86-cmd/bimdozerewe/releases/latest/download/Bimdozerewe-Setup.exe" download data-t="0">دایبەزێنە بۆ ویندۆز</a><p class="info" data-t="1">بەخۆڕایی · ٩٩ مێگابایت · ویندۆز ١٠ و ١١ (٦٤ بیت)</p><p class="phone" data-t="8">ئەم یارییە بۆ کۆمپیوتەری ویندۆزە. ئەم پەڕەیە لە کۆمپیوتەرەکەتدا بکەرەوە بۆ دابەزاندن.</p><a class="more" href="#trailer" data-t="2">تریلەرەکە ببینە</a></div></div>
+ <div class="wrap"><div id="say"><img id="logo" src="img/logo.jpg" alt="" width="132" height="132"><h1 data-t="title">بمدۆزەرەوە</h1><p class="tag" data-t="tag">هەندێک یاری هەرگیز تەواو نابن.</p><a class="dl" href="https://github.com/razwanpasha86-cmd/bimdozerewe/releases/latest/download/Bimdozerewe-Setup.exe" download data-t="0">دایبەزێنە بۆ ویندۆز</a><p class="info" data-t="1">بەخۆڕایی · ٩٩ مێگابایت · ویندۆز ١٠ و ١١ (٦٤ بیت)</p><p class="phone" data-t="8">ئەم یارییە بۆ کۆمپیوتەری ویندۆزە. ئەم پەڕەیە لە کۆمپیوتەرەکەتدا بکەرەوە بۆ دابەزاندن.</p><a class="more" href="#trailer" data-t="2">تریلەرەکە ببینە</a></div></div>
  <p id="look" data-t="look">تەنها کاتێک دەجووڵێت کە سەیری ناکەم.</p>
 </header>
 <main>
