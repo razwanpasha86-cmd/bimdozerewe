@@ -13,5 +13,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          echo "8f7ee6e0036a262d2bb57b0dd70f4a4e2dbe80d8ff9291f39e459e607a5bb82a  Bimdozerewe-Setup.exe" | sha256sum -c
-          gh release create v1.0.0 Bimdozerewe-Setup.exe --target main --latest --title "Bimdozerewe (Find Me) 1.0" --notes "Windows 10 and 11 (64-bit). Download Bimdozerewe-Setup.exe and double-click it."
+          echo "e1415b6633abbda642cd0fb6979c11e4ce71234abf75ccbd00ed612b08c90d6b  Bimdozerewe-Setup.exe" | sha256sum -c
+          gh release create v1.0.2 Bimdozerewe-Setup.exe --target main --latest --title "Bimdozerewe (Find Me) 1.0.2" --notes "Windows 10 and 11 (64-bit). Download Bimdozerewe-Setup.exe and double-click it."
